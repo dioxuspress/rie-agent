@@ -1,0 +1,242 @@
+version: "0.1"
+meta:
+  slug: "arch"
+  title: "`rie-agent` v1.0.0 — Pure-Rust Autonomous AI Agent Architecture"
+  subtitle: "11-Crate Zero-`unwrap()` Workspace (`core` + `v0.1` -> `v1.0`): Streaming Gateway -> Cancel-Safe FSM & Hybrid Memory -> Sandboxed Tools/MCP/Worktree -> Conformal Jev Guardrails & VCR"
+  domain: "AI Agent Runtime"
+  stack: "Rust 2024 · Tokio · Axum · Tantivy · Candle · Burn"
+  forbidden:
+    - "TODO"
+    - "TBD"
+    - "M2 Max"
+    - "M3 Max"
+theme:
+  preset: "editorial-light"
+canvas:
+  width: 1520
+  padding: 36
+diagram:
+  kind: "arch"
+  layers:
+    - id: "ingress"
+      name: "Ingress, Streaming & Routing (v0.1 / v0.9 / v1.0)"
+      tone: "blue"
+      height_weight: 1.05
+      nodes:
+        - id: "axum_gw"
+          title: "Axum Multi-Tenant SSE Gateway"
+          subtitle: "`v1.0` · Token Bucket · `Last-Event-ID` · Drain"
+          shape: "gateway"
+          icon: "api"
+          col: 0.0
+          span: 3.3
+        - id: "sse_fsm"
+          title: "Zero-Copy SSE & `<think>` FSM"
+          subtitle: "`v0.1` · 175 MiB/s · 4B UTF-8 · RAII Billing"
+          shape: "card"
+          icon: "rust"
+          col: 4.35
+          span: 3.3
+          featured: true
+        - id: "dual_router"
+          title: "Candle + Burn Complexity Router"
+          subtitle: "`v0.9` · 8.17 µs · 0.6B/4B Pareto · 4.6e-10"
+          shape: "kernel"
+          icon: "llm"
+          col: 8.7
+          span: 3.3
+    - id: "control"
+      name: "Autonomous FSM, Context & Hybrid Memory (v0.2 / v0.5 / v0.6)"
+      tone: "purple"
+      height_weight: 1.15
+      nodes:
+        - id: "atomic_ctx"
+          title: "Atomic Context & Prefix Lock"
+          subtitle: "`v0.2` · 0 Orphans · 99.46% KV Prefix Hit"
+          shape: "cache"
+          icon: "rust"
+          col: 0.0
+          span: 3.3
+        - id: "agent_fsm"
+          title: "Cancel-Safe ReAct+Plan FSM"
+          subtitle: "`v0.5` · SHA-256 Checkpoint · Pathology Heal"
+          shape: "macro"
+          icon: "agent"
+          col: 4.35
+          span: 3.3
+          featured: true
+        - id: "hybrid_mem"
+          title: "SQLite WAL + Tantivy + Candle RRF"
+          subtitle: "`v0.6` · `Supersede` Lineage · 0% Stale Leak"
+          shape: "database"
+          icon: "vector"
+          col: 8.7
+          span: 3.3
+    - id: "execution"
+      name: "Typed Tools, OS Sandbox, MCP & Multi-Agent (v0.3 / v0.4 / v0.7 / v0.8)"
+      tone: "teal"
+      height_weight: 1.15
+      nodes:
+        - id: "rw_sched"
+          title: "RW Barrier Scheduler"
+          subtitle: "`v0.3` · Strict Schema · 3.02×"
+          shape: "card"
+          icon: "rust"
+          col: 0.0
+          span: 2.7
+        - id: "os_jail"
+          title: "WorkspaceJail & `-pgid`"
+          subtitle: "`v0.4` · 5/5 Symlinks · CAS"
+          shape: "container"
+          icon: "terminal"
+          col: 3.1
+          span: 2.7
+        - id: "mcp_hub"
+          title: "Dual-Transport MCP Hub"
+          subtitle: "`v0.7` · Stdio+SSE · 4/4 Guard"
+          shape: "gateway"
+          icon: "grpc"
+          col: 6.2
+          span: 2.7
+        - id: "worktree_swarm"
+          title: "Worktree Swarm Pool"
+          subtitle: "`v0.8` · `merge-tree` · -93% Tok"
+          shape: "macro"
+          icon: "agent"
+          col: 9.3
+          span: 2.7
+    - id: "guardrails"
+      name: "Real-Time Conformal Guardrails & Evaluation (v0.9 / v1.0)"
+      tone: "amber"
+      height_weight: 1.15
+      nodes:
+        - id: "jev_guard"
+          title: "Mondrian Conformal `Jev` Guard"
+          subtitle: "`v0.9` · L1 Redline + HITL · 0% Hijack"
+          shape: "card"
+          icon: "auth"
+          col: 0.0
+          span: 3.3
+          featured: true
+        - id: "faith_repair"
+          title: "Pre-Response Silent Self-Repair"
+          subtitle: "`v0.9` · Cross-Unit Numeric Provenance"
+          shape: "card"
+          icon: "llm"
+          col: 4.35
+          span: 3.3
+        - id: "otel_vcr"
+          title: "Tracing, Prometheus & BLAKE3 VCR"
+          subtitle: "`v1.0` · 40 Traj in 1.44 ms · Pass^{k}"
+          shape: "database"
+          icon: "observability"
+          col: 8.7
+          span: 3.3
+    - id: "foundation"
+      name: "Shared Core & Verified Execution Targets (core / CI / L4)"
+      tone: "slate"
+      height_weight: 0.95
+      nodes:
+        - id: "core_crate"
+          title: "`rie-agent-core` Shared Zero-`unwrap()` Primitives"
+          subtitle: "`BTreeMap` JSON · SHA-256 · POSIX Atomic Write · `.no_proxy()` Client"
+          shape: "card"
+          icon: "rust"
+          col: 0.0
+          span: 5.7
+        - id: "verified_targets"
+          title: "Offline Deterministic CI & NVIDIA L4 vLLM"
+          subtitle: "11 Crates · 32 Unit Tests · 10/10 E2E (5.41 s) · Qwen3 0.6B/4B"
+          shape: "cloud"
+          icon: "gpu"
+          col: 6.3
+          span: 5.7
+  edges:
+    - from: "axum_gw"
+      to: "sse_fsm"
+      label: "SSE Stream"
+      kind: "main"
+      step: 1
+    - from: "sse_fsm"
+      to: "dual_router"
+      label: "Route Tier"
+      kind: "normal"
+    - from: "sse_fsm"
+      to: "agent_fsm"
+      label: "StreamEvent"
+      kind: "main"
+      step: 2
+    - from: "agent_fsm"
+      to: "atomic_ctx"
+      label: "Prefix Lock"
+      kind: "normal"
+    - from: "agent_fsm"
+      to: "hybrid_mem"
+      label: "RRF Recall"
+      kind: "normal"
+    - from: "atomic_ctx"
+      to: "rw_sched"
+      label: "Typed Args"
+      kind: "normal"
+    - from: "agent_fsm"
+      to: "os_jail"
+      label: "Sandboxed Exec"
+      kind: "main"
+      step: 3
+    - from: "agent_fsm"
+      to: "mcp_hub"
+      label: "MCP Call"
+      kind: "normal"
+    - from: "hybrid_mem"
+      to: "worktree_swarm"
+      label: "Digest"
+      kind: "dashed"
+    - from: "rw_sched"
+      to: "jev_guard"
+      label: "Pre-Tool"
+      kind: "normal"
+    - from: "os_jail"
+      to: "jev_guard"
+      label: "Conformal Audit"
+      kind: "main"
+      step: 4
+    - from: "mcp_hub"
+      to: "faith_repair"
+      label: "Observations"
+      kind: "normal"
+    - from: "worktree_swarm"
+      to: "otel_vcr"
+      label: "Spans & Diff"
+      kind: "dashed"
+    - from: "jev_guard"
+      to: "faith_repair"
+      label: "Provenance"
+      kind: "main"
+      step: 5
+    - from: "faith_repair"
+      to: "otel_vcr"
+      label: "JSONL + VCR"
+      kind: "main"
+      step: 6
+    - from: "jev_guard"
+      to: "axum_gw"
+      label: "Block / HITL Gate"
+      kind: "error"
+      corridor: "left"
+    - from: "jev_guard"
+      to: "core_crate"
+      label: "SHA-256 & Atomic FS"
+      kind: "dashed"
+    - from: "otel_vcr"
+      to: "verified_targets"
+      label: "CI & L4 Suite"
+      kind: "normal"
+  legend:
+    - kind: "main"
+      label: "Primary Autonomous Execution & Guardrail Hot Path"
+    - kind: "normal"
+      label: "Synchronous Control / Context / Tool Dispatch"
+    - kind: "dashed"
+      label: "Async Digest, Telemetry & Core Primitives"
+    - kind: "error"
+      label: "Pre-Tool Block / Mondrian HITL Escalation"
