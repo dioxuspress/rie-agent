@@ -1,0 +1,21 @@
+[package]
+name = "rie-agent-v02"
+version = "0.2.0"
+description = "Typed Conversation ADT, atomic tool_call_id transaction pairing, RadixAttention prefix-stable prompt builder, UTF-8 head-tail elision, and dual-watermark context compaction"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+authors.workspace = true
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+reqwest.workspace = true
+rie-agent-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+tokio.workspace = true

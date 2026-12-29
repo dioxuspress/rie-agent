@@ -1,0 +1,10 @@
+/target
+.DS_Store
+*.tmp
+.rie_atomic_*
+.rie_ckpt_*
+colab_metrics.json
+local_metrics.json
+trajectories.jsonl
+__pycache__/
+*.pyc

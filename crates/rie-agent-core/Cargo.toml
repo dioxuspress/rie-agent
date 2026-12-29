@@ -1,0 +1,22 @@
+[package]
+name = "rie-agent-core"
+version = "0.1.0"
+description = "Shared zero-unwrap primitives for rie-agent: canonical JSON, SHA-256 digests, atomic file writes, loopback no-proxy HTTP client, and benchmark CLI parsing"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+authors.workspace = true
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+reqwest.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+tokio = { workspace = true, features = ["net", "io-util"] }
