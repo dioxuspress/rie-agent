@@ -1,0 +1,26 @@
+[package]
+name = "rie-agent-v08"
+version = "0.8.0"
+description = "Reactive multi-agent swarm bus with RBAC capability firewalls, Rayon work-stealing scanner, and RAII Git worktree pool with lossless 3-way merge-tree precheck"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+authors.workspace = true
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+crossbeam.workspace = true
+parking_lot.workspace = true
+rayon.workspace = true
+reqwest.workspace = true
+rie-agent-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tempfile.workspace = true
+tokio = { workspace = true, features = ["process", "io-util", "fs"] }
+tokio-util.workspace = true
+tracing.workspace = true

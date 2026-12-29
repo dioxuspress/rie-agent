@@ -6,6 +6,11 @@ members = [
   "crates/rie-agent-v03",
   "crates/rie-agent-v04",
   "crates/rie-agent-v05",
+  "crates/rie-agent-v06",
+  "crates/rie-agent-v07",
+  "crates/rie-agent-v08",
+  "crates/rie-agent-v09",
+  "crates/rie-agent-v10",
 ]
 resolver = "2"
 
@@ -25,18 +30,32 @@ expect_used = "deny"
 undocumented_unsafe_blocks = "deny"
 
 [workspace.dependencies]
+axum = "0.8"
+blake3 = "1.8"
+burn = { version = "0.22.1", default-features = false, features = ["std", "flex"] }
 bytes = "1.10"
+candle-core = "0.11"
+candle-nn = "0.11"
+crossbeam = "0.8"
 futures-util = "0.3"
 libc = "0.2"
+parking_lot = "0.12"
+rayon = "1.11"
 regex = "1.12"
 reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
 rie-agent-core = { path = "crates/rie-agent-core" }
+rusqlite = { version = "0.32", features = ["bundled"] }
 schemars = "0.8"
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
 sha2 = "0.10"
 syn = { version = "2.0", features = ["full", "visit"] }
+tantivy = "0.27"
 tempfile = "3"
 tokio = { version = "1.49", features = ["rt-multi-thread", "macros", "sync", "time"] }
+tokio-metrics = "0.4"
+tokio-stream = "0.1"
 tokio-util = "0.7"
+tower = { version = "0.5", features = ["util"] }
 tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt", "registry"] }

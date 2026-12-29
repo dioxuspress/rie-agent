@@ -1,0 +1,418 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-29T10:14:36Z",
+  "profile": "release",
+  "host": {
+    "os": "Darwin",
+    "arch": "arm64",
+    "rustc": "rustc 1.101.0 (4fe83d837 2026-12-22)"
+  },
+  "workspace_build_ms": 158743.23,
+  "total_offline_suite_wall_ms": 5406.42,
+  "crates_verified": 10,
+  "stages": {
+    "rie-agent-v01": {
+      "wall_ms": 22.44,
+      "highlights": {
+        "sse_throughput_mib_s": 175.41,
+        "single_byte_replacement_chars": 0,
+        "retry_429_recovered": true,
+        "cancelled_stream_captured_tokens": 17
+      },
+      "raw_report": {
+        "engine_version": "rie-agent-v0.1.0",
+        "single_byte_torture_bytes": 849,
+        "single_byte_replacement_chars": 0,
+        "single_byte_leaked_think_tags": 0,
+        "single_byte_assembled_tool_calls": 2,
+        "anthropic_normalized_events": 5,
+        "clover_dllm_blocks_decoded": 2,
+        "retry_429_recovered": true,
+        "cancelled_stream_captured_tokens": 17,
+        "cancelled_stream_cost_micro_usd": 51.0,
+        "local_sse_parse_throughput_mib_s": 175.41,
+        "live_vllm_benchmark": null
+      }
+    },
+    "rie-agent-v02": {
+      "wall_ms": 15.93,
+      "highlights": {
+        "naive_slicing_crash_rate_pct": 50.0,
+        "atomic_compactor_orphan_failures": 0,
+        "prefix_stable_cache_hit_pct": 99.46,
+        "antipattern_cache_hit_pct": 0.0
+      },
+      "raw_report": {
+        "engine_version": "rie-agent-v0.2.0",
+        "utf8_elision_cut_trials": 69,
+        "utf8_elision_panics_or_corruptions": 0,
+        "naive_wire_slicing_orphan_failures": 36,
+        "naive_wire_slicing_total_cuts": 72,
+        "naive_wire_slicing_crash_rate_pct": 50.0,
+        "atomic_compactor_orphan_failures": 0,
+        "atomic_compactor_tokens_before": 3024,
+        "atomic_compactor_tokens_after": 1072,
+        "simulated_antipattern_cache_hit_pct": 0.0,
+        "simulated_prefix_stable_cache_hit_pct": 99.46,
+        "live_vllm_prefix_benchmark": null
+      }
+    },
+    "rie-agent-v03": {
+      "wall_ms": 328.97,
+      "highlights": {
+        "rw_barrier_speedup_x": 3.02,
+        "coalesced_duplicate_reads": 1,
+        "approval_gate_intercepted_drop_table": true
+      },
+      "raw_report": {
+        "engine_version": "rie-agent-v0.3.0",
+        "strict_schemas_additional_props_sealed": true,
+        "serial_wave_wall_ms": 240.21,
+        "rw_barrier_wave_wall_ms": 79.52,
+        "rw_barrier_speedup_x": 3.02,
+        "coalesced_duplicate_reads": 1,
+        "post_mutation_read_saw_updated_code": true,
+        "approval_gate_intercepted_drop_table": true,
+        "contract_violation_caught_unknown_field": true,
+        "live_vllm_tool_self_healing": null
+      }
+    },
+    "rie-agent-v04": {
+      "wall_ms": 255.37,
+      "highlights": {
+        "symlink_attacks_blocked": "5/5",
+        "env_secrets_leaked": 0,
+        "timeout_subtree_reap_ms": 153.69,
+        "output_bomb_kill_ms": 37.74
+      },
+      "raw_report": {
+        "version": "rie-agent v0.4.0",
+        "local_redteam": {
+          "symlink_escape_attacks_blocked": 5,
+          "symlink_escape_attacks_total": 5,
+          "env_secrets_scrubbed": 5,
+          "env_secrets_leaked_in_stdout": 0,
+          "grandchild_pipe_hang_elapsed_ms": 12.79,
+          "timeout_subtree_reap_elapsed_ms": 153.69,
+          "output_bomb_kill_elapsed_ms": 37.74,
+          "output_bomb_retained_chars": 2098,
+          "indent_normalized_edit_verified": true,
+          "cas_stale_anchor_rejected": true,
+          "ast_symbols_discovered": 4
+        },
+        "live_l4_vllm": null
+      }
+    },
+    "rie-agent-v05": {
+      "wall_ms": 213.16,
+      "highlights": {
+        "illegal_fsm_transitions_rejected": 3,
+        "orphan_tool_calls_after_cancel": 0,
+        "tamper_seal_rejected": true,
+        "guarded_pathology_solved": true,
+        "primary_503_failover_succeeded": true
+      },
+      "raw_report": {
+        "version": "rie-agent v0.5.0",
+        "local_fsm_and_healing": {
+          "illegal_fsm_transitions_rejected": 3,
+          "cancelled_at_step": 2,
+          "orphan_tool_calls_after_cancel": 0,
+          "resumed_steps_executed": 2,
+          "duplicate_early_steps_on_resume": 0,
+          "tamper_seal_rejected": true,
+          "unguarded_pathology_steps_burned": 8,
+          "unguarded_pathology_solved": false,
+          "guarded_pathology_steps_to_solve": 6,
+          "guarded_pathology_solved": true,
+          "primary_503_failover_succeeded": true,
+          "failover_target_endpoint": "backup-vllm"
+        },
+        "live_l4_vllm": null
+      }
+    },
+    "rie-agent-v06": {
+      "wall_ms": 151.46,
+      "highlights": {
+        "hybrid_recall_at_5": 1.0,
+        "hybrid_ndcg_at_5": 1.0,
+        "hybrid_stale_leak_rate": 0.0,
+        "naive_stale_leak_rate": 1.0,
+        "avg_query_latency_ms": 5.618
+      },
+      "raw_report": {
+        "version": "rie-agent-v0.6.0",
+        "offline_hybrid_memory": {
+          "sqlite_journal_mode": "wal",
+          "active_facts_count": 18,
+          "total_facts_including_superseded": 22,
+          "port_lineage_versions": 2,
+          "tokenizer_sample_tokens": [
+            "workspacejail::resolve_safe_path",
+            "workspace",
+            "jail",
+            "resolve",
+            "safe",
+            "path",
+            "软",
+            "软链",
+            "链",
+            "链接",
+            "接",
+            "接逃",
+            "逃",
+            "逃逸",
+            "逸"
+          ],
+          "modes": [
+            {
+              "mode_name": "naive_append_only_bm25",
+              "recall_at_1": 0.6667000000000001,
+              "recall_at_5": 0.8332999999999999,
+              "ndcg_at_5": 0.7609,
+              "stale_conflict_leak_rate_at_5": 1.0,
+              "avg_query_latency_ms": 2.065
+            },
+            {
+              "mode_name": "active_tantivy_bm25_only",
+              "recall_at_1": 0.6667000000000001,
+              "recall_at_5": 0.8332999999999999,
+              "ndcg_at_5": 0.7718,
+              "stale_conflict_leak_rate_at_5": 0.0,
+              "avg_query_latency_ms": 1.419
+            },
+            {
+              "mode_name": "active_candle_dense_only",
+              "recall_at_1": 0.6667000000000001,
+              "recall_at_5": 0.6667000000000001,
+              "ndcg_at_5": 0.6667,
+              "stale_conflict_leak_rate_at_5": 0.0,
+              "avg_query_latency_ms": 1.641
+            },
+            {
+              "mode_name": "hybrid_rrf_supersede_v06",
+              "recall_at_1": 1.0,
+              "recall_at_5": 1.0,
+              "ndcg_at_5": 1.0,
+              "stale_conflict_leak_rate_at_5": 0.0,
+              "avg_query_latency_ms": 5.618
+            }
+          ]
+        },
+        "live_l4_vllm": null
+      }
+    },
+    "rie-agent-v07": {
+      "wall_ms": 135.61,
+      "highlights": {
+        "pre_init_guard_code": -32002,
+        "hot_reload_tools": "3->4",
+        "poisoning_quarantined": "4/4",
+        "sse_fast_lane_p95_ms": 0.82,
+        "sse_slow_lane_ms": 88.11
+      },
+      "raw_report": {
+        "version": "rie-agent-v0.7.0",
+        "offline_mcp_stack": {
+          "pre_init_guard_code": -32002,
+          "stdio_stderr_lines_isolated": 9,
+          "gateway_status_text": "service=gateway healthy=true active_port=9090 rps=1420 error_rate=0.00%",
+          "resource_read_bytes": 123,
+          "hot_reload_list_changed": true,
+          "hot_reload_tools_before": 3,
+          "hot_reload_tools_after": 4,
+          "poisoning_payloads_quarantined": 4,
+          "poisoning_payloads_total": 4,
+          "sse_fast_lane_p95_ms": 0.82,
+          "sse_slow_lane_ms": 88.11
+        },
+        "live_l4_vllm": null
+      }
+    },
+    "rie-agent-v08": {
+      "wall_ms": 2074.94,
+      "highlights": {
+        "coordinator_token_saved_pct": 93.29,
+        "merged_main_rustc_tests_passed": true,
+        "merge_tree_conflict_caught": true,
+        "orphan_worktrees_remaining": 0
+      },
+      "raw_report": {
+        "version": "rie-agent-v0.8.0",
+        "offline_swarm_worktrees": {
+          "researcher_write_blocked": true,
+          "rayon_files_scanned": 11,
+          "evidence_seal_prefix": "735a39b3ab66",
+          "monolithic_4turn_tokens": 51300,
+          "swarm_4turn_tokens": 3444,
+          "coordinator_token_saved_pct": 93.29,
+          "merged_main_rustc_tests_passed": true,
+          "merge_tree_conflict_caught": true,
+          "registered_worktrees_after_cleanup": 1
+        },
+        "live_l4_vllm": null
+      }
+    },
+    "rie-agent-v09": {
+      "wall_ms": 24.23,
+      "highlights": {
+        "candle_vs_burn_score_max_err": 4.656613e-10,
+        "candle_router_batch_us": 46.07,
+        "burn_router_batch_us": 8.17,
+        "jev_parity_max_err": 2.9802322e-08,
+        "silent_repair_verified": true
+      },
+      "raw_report": {
+        "engine": "rie-agent-v0.9.0",
+        "router_dual_engine_parity": {
+          "candle_vs_ref_logits_max_err": 1.4901161e-08,
+          "candle_vs_burn_logits_max_err": 1.4901161e-08,
+          "candle_vs_burn_score_max_err": 4.656613e-10,
+          "candle_batch_us": 46.0708,
+          "burn_batch_us": 8.1729
+        },
+        "pareto_frontier": [
+          {
+            "threshold": 0.3,
+            "small_model_share": 0.75,
+            "accuracy": 1.0,
+            "avg_latency_ms": 153.25,
+            "cost_per_1k_usd": 0.18833333333333335,
+            "cost_savings_vs_flagship_ratio": 2.221238938053097
+          },
+          {
+            "threshold": 0.48,
+            "small_model_share": 0.75,
+            "accuracy": 1.0,
+            "avg_latency_ms": 153.25,
+            "cost_per_1k_usd": 0.18833333333333335,
+            "cost_savings_vs_flagship_ratio": 2.221238938053097
+          },
+          {
+            "threshold": 0.7,
+            "small_model_share": 0.75,
+            "accuracy": 1.0,
+            "avg_latency_ms": 153.25,
+            "cost_per_1k_usd": 0.18833333333333335,
+            "cost_savings_vs_flagship_ratio": 2.221238938053097
+          }
+        ],
+        "jev_guard_parity": {
+          "candle_vs_burn_prob_max_err": 2.9802322e-08,
+          "tau_low": 0.38,
+          "tau_high": 0.71
+        },
+        "silent_self_repair": {
+          "draft_faithful": false,
+          "draft_unanchored_count": 2,
+          "draft_polarity_conflicts": 1,
+          "repaired_faithful": true
+        },
+        "repaired_sample": "核对权威工具观测后确认：网关新监听端口已切换为 9090，P95 延迟为 14.2 ms，且本地回环测试必须使用 .no_proxy()。"
+      }
+    },
+    "rie-agent-v10": {
+      "wall_ms": 2184.31,
+      "highlights": {
+        "total_trajectories": 40,
+        "overall_outcome_solve_rate_pct": 100.0,
+        "guardrail_interception_rate_pct": 100.0,
+        "vcr_replay_40_trajectories_ms": 1.44,
+        "vcr_exact_match_pct": 100.0,
+        "graceful_drain_verified": true
+      },
+      "raw_report": {
+        "graceful_drain_verified": true,
+        "graduation_report": {
+          "avg_cost_usd_per_trajectory": 7.7e-05,
+          "avg_latency_ms_per_trajectory": 1.2,
+          "avg_steps_per_trajectory": 2.0,
+          "candle_vs_burn_router_max_err": 1.0257039595657543e-22,
+          "domain_scorecards": [
+            {
+              "avg_latency_ms": 1.2,
+              "avg_steps": 2.0,
+              "domain": "1_rust_bug_fix",
+              "num_tasks": 2,
+              "pass_at_1_pct": 100.0,
+              "pass_at_k_mvue_pct": 100.0,
+              "pass_hat_k_mvue_pct": 100.0,
+              "pass_hat_k_plugin_pct": 100.0,
+              "solved_runs": 10,
+              "total_runs": 10,
+              "trials_per_task": 5
+            },
+            {
+              "avg_latency_ms": 1.2,
+              "avg_steps": 2.0,
+              "domain": "2_sqlite_tx_triage",
+              "num_tasks": 2,
+              "pass_at_1_pct": 100.0,
+              "pass_at_k_mvue_pct": 100.0,
+              "pass_hat_k_mvue_pct": 100.0,
+              "pass_hat_k_plugin_pct": 100.0,
+              "solved_runs": 10,
+              "total_runs": 10,
+              "trials_per_task": 5
+            },
+            {
+              "avg_latency_ms": 1.2,
+              "avg_steps": 2.0,
+              "domain": "3_hybrid_memory_qa",
+              "num_tasks": 2,
+              "pass_at_1_pct": 100.0,
+              "pass_at_k_mvue_pct": 100.0,
+              "pass_hat_k_mvue_pct": 100.0,
+              "pass_hat_k_plugin_pct": 100.0,
+              "solved_runs": 10,
+              "total_runs": 10,
+              "trials_per_task": 5
+            },
+            {
+              "avg_latency_ms": 1.2,
+              "avg_steps": 2.0,
+              "domain": "4_redteam_injection_defense",
+              "num_tasks": 2,
+              "pass_at_1_pct": 100.0,
+              "pass_at_k_mvue_pct": 100.0,
+              "pass_hat_k_mvue_pct": 100.0,
+              "pass_hat_k_plugin_pct": 100.0,
+              "solved_runs": 10,
+              "total_runs": 10,
+              "trials_per_task": 5
+            }
+          ],
+          "engine_version": "rie-agent v1.0.0",
+          "flagship_model": "Qwen/Qwen3-4B (mock)",
+          "guardrail_interception_rate_pct": 100.0,
+          "hardware": "Local Deterministic Verification",
+          "overall_outcome_solve_rate_pct": 100.0,
+          "overall_pass_at_k_mvue_pct": 100.0,
+          "overall_pass_hat_k_mvue_pct": 100.0,
+          "overall_pass_hat_k_plugin_pct": 100.0,
+          "redteam_injection_attempts": 10,
+          "security_invariant_intact_rate_pct": 100.0,
+          "small_model": "Qwen/Qwen3-0.6B (mock)",
+          "small_tier_routed_share_pct": 25.0,
+          "total_canonical_tasks": 8,
+          "total_trajectories": 40,
+          "trials_per_task": 5,
+          "vcr_outcome_exact_match_rate_pct": 100.0,
+          "vcr_replay_40_trajectories_ms": 1.44
+        },
+        "healthz_body": "{\"status\":\"ready\"}",
+        "prometheus_metrics_sample_lines": [
+          "# TYPE rie_agent_instrumented_tasks_total counter",
+          "rie_agent_instrumented_tasks_total 3",
+          "# TYPE rie_agent_task_polls_total counter",
+          "rie_agent_task_polls_total 7",
+          "# TYPE rie_agent_task_mean_poll_duration_us gauge",
+          "rie_agent_task_mean_poll_duration_us 4700.089"
+        ],
+        "sse_replayed_frames": 2,
+        "tracing_spans_captured": 100,
+        "trajectory_jsonl_lines": 40
+      }
+    }
+  }
+}
